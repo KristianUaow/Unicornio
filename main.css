@@ -1,0 +1,75 @@
+body {
+    background: linear-gradient(to right, #f9d423, #ff4e50);
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    font-size: 16px;
+    color: #fff;
+    text-shadow: 1px 1px 2px #500;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .contenedor {
+    max-width: 900px;
+    margin: auto;
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 50000px;
+    padding: 30px;
+    margin-top: 40px;
+    box-shadow: 0 0 30px #fff5;
+    text-align: center;
+    animation: brillar 10s infinite alternate;
+  }
+  
+  h1 {
+    font-size: 36px;
+    color: #fff0f5;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px #ff69b4;
+  }
+  
+  p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #fffaf0;
+  }
+  
+  img {
+    max-width: 100%;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: 0 8px 90px #182880;
+    transition: transform 0.1s ease;
+    filter: brightness(1.2);
+  }
+  
+  img:hover {
+    transform: scale(1.05);
+  }
+  
+  a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #ff69b4;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    box-shadow: 0 0 10px #ff69b4;
+    transition: background-color 0.3s ease;
+  }
+  
+  a:hover {
+    background-color: #ff36ff50;
+  }
+  
+  @keyframes brillar {
+    from {
+      box-shadow: 0 0 42px #ff69b4;
+    }
+    to {
+      box-shadow: 0 0 60px #ffd700;
+    }
+  }
+  
